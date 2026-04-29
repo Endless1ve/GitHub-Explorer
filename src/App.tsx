@@ -1,7 +1,9 @@
 
-import './App.css'
+import axiosInstance from './api/axiosInstance'
 
 function App() {
+
+  console.log(axiosInstance)
 
   return (
     <>
